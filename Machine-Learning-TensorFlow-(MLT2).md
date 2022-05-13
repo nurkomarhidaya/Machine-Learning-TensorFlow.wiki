@@ -1,4 +1,5 @@
 https://www.tensorflow.org/install
+https://colab.research.google.com/drive/1ihHVGrTOvC5IjuGbT8JqbulxHAhJ47UD
 
 # Deskripsi Pelatihan 
 Pelatihan Machine Learning-TensorFlow akan mempelajari konsep dan pengaplikasian AI untuk
