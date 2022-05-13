@@ -18,7 +18,7 @@ spesialisasi berikut:
 # Output Pelatihan
 Peserta memahami cara kerja Machine learning dan TensorFlow
 
-# Rencana Materi Pelatihan
+# Materi Pelatihan
 1. Python
 * ● Expression, variables, function, conditionals
 * ● String, List, Dictionary
@@ -27,17 +27,68 @@ Peserta memahami cara kerja Machine learning dan TensorFlow
 * ● Writing the script
 
 2. Math - Linear Algebra
+* ● Linear Algebra and Math for ML
+* ● Vectors
+* ● Matrices in Linear Algebra
+* ● Matrices and Linear Mappings
+* ● Eigenvalues Eigenvectors
+
 3. Math - Multivariate Calculus
+* ● What is Calculus
+* ● Multivariate Calculus
+* ● Multivariate Chain Rule
+* ● Taylor Series
+* ● Intro to Optimization
+* ● Regression
+
 4. Math - Principal Component Analysis
+* ● Statistics
+* ● Inner Products
+* ● Orthogonal Projection
+* ● PCA
+
 5. Intro to TF AI ML DL
+* ● Linear Regression
+* ● Computer Vision
+* ● Convolutional Neural Network
+* ● Handling complex images
+
 6. Convolutional Neural Network
+* ● Exploring dataset
+* ● Augmentation
+* ● Transfer Learning
+* ● Multiclass Classifications
+
 7.  Natural Language Processing TF
+* ● Sentiment In Text
+* ● Word Embedding
+* ● Sequence model
+* ● Sequence model & Literature
+
 8. Sequences, Time Series, Prediction
+* ● Sequences and Prediction
+* ● Deep Neural Network for Time Series
+* ● Recurrent Neural Network for Time Series
+* ● Real World time series data
+* ● Structuring Machine Learning Projects
+
 9. Device Based model in TF Lite
+* ● Training own model
+* ● Running TF model in Android App
+* ● Building TF model in IOS
+* ● TF Lite on devices
+
 10. Data Pipelines with TF Data Services
+* ● TFDS Data Pipelines
+* ● Split and Slice API for Dataset in TF
+* ● Exporting your data into the training pipeline
+* ● Parallelization with TFDS
+
 11. Advanced Deployment with TF
-
-
+* ● Tensorflow extended
+* ● Sharing pre trained model with TF Hub
+* ● Tensorboard tools
+* ● Federated learning
 
 
 
