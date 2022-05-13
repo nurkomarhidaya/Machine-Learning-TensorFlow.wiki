@@ -1,3 +1,5 @@
+https://www.tensorflow.org/install
+
 # Deskripsi Pelatihan 
 Pelatihan Machine Learning-TensorFlow akan mempelajari konsep dan pengaplikasian AI untuk
 memecahkan berbagai masalah dengan menggunakan Machine Learning dan mempelajari
